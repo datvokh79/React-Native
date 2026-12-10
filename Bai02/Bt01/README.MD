@@ -35,7 +35,7 @@
 ## 4. Đường dẫn dự án
 
 - **GitHub:** https://github.com/datvokh79/React-Native
-- **Expo Snack:** [DÁN LINK CHIA SẺ TRỰC TIẾP CỦA MYAPP_V2 TẠI ĐÂY]
+- **Expo Snack:** https://snack.expo.dev/@tiendatkh79/myapp_v2
 - **Trang quản lý Expo Snacks:** https://expo.dev/accounts/tiendatkh79/snacks
 
 ## 5. Cấu trúc giao diện
@@ -90,8 +90,6 @@ Bt01/
     ├── 04-ca-nhan.png
     └── 05-cau-truc-components.png
 ```
-
-*Lưu ý: Cấu trúc trên là cấu trúc tham khảo để sắp xếp bài nộp. Hãy điều chỉnh theo đúng vị trí các file thực tế của dự án.*
 
 ## 8. Hình ảnh kết quả thực hiện
 
