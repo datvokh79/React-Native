@@ -6,6 +6,8 @@
 **Lớp:** CĐ-CNTT18B  
 **Mã sinh viên:** CDCNTT18B09  
 **Nền tảng:** Expo / React Native
+**LINK ỨNG DỤNG EXPO SNACK:**  
+[https://snack.expo.dev/@tiendatkh79/myapp_v1]
 
 ---
 
@@ -66,9 +68,9 @@ Thay vì chỉ đơn thuần là một thư viện hình ảnh, FRAMELOG hướn
 ```text
 MyApp_V1/
 ├── App.js
-├── assets/
-│   └── avatar.jpg
 └── src/
+    ├── assets/
+        └── avatar.jpg
     ├── components/
     │   ├── Header.js
     │   ├── BottomNavigation.js
@@ -136,4 +138,4 @@ Quá trình phát triển giúp vận dụng kiến thức về component, props
 ---
 
 **LINK ỨNG DỤNG EXPO SNACK:**  
-[Điền đường dẫn Expo Snack của dự án tại đây]
+[https://snack.expo.dev/@tiendatkh79/myapp_v1]
