@@ -291,8 +291,6 @@ export default function CourseCard({ monHoc, index }) {
     : monHoc.tienDo === 0
       ? MAU.nauNhat
       : MAU.cam;
-
-  // Phần giao diện hiển thị bên dưới
 }
 ```
 
