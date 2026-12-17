@@ -21,7 +21,7 @@ MultiScreenApp là ứng dụng giới thiệu những câu chuyện thông qua 
 ## 2. Link ứng dụng Expo
 
 - **Tên bài nộp:** MultiScreenApp
-- **Link Expo Snack:** [DÁN LINK EXPO SNACK CỦA BẠN VÀO ĐÂY]
+- **Link Expo Snack:** https://snack.expo.dev/@tiendatkh79/multiscreenapp
 
 ## 3. Cấu trúc thư mục
 
