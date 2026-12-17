@@ -34,7 +34,7 @@ Mục tiêu của bài tập là thực hành cách chia giao diện thành các
 
 **Mã nguồn GitHub:**
 
-[React-Native – Bt02] https://github.com/datvokh79/React-Native/Bai02
+[React-Native] https://github.com/datvokh79/React-Native
 
 ## 3. Công nghệ sử dụng
 
