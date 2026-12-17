@@ -1,0 +1,58 @@
+const sanPham = [
+  {
+    id: 'SP01',
+    ten: 'Canon EOS R50',
+    moTa: 'Máy ảnh mirrorless nhỏ gọn, phù hợp cho người mới bắt đầu.',
+    gia: 16500000,
+    hinhAnh: require('../assets/canon-eos-r50.webp'),
+    danhMuc: 'Máy ảnh',
+    noiBat: true,
+  },
+  {
+    id: 'SP02',
+    ten: 'Canon RF 50mm F1.8 STM',
+    moTa: 'Ống kính chân dung nhỏ gọn, khẩu độ lớn, xóa phông đẹp.',
+    gia: 4500000,
+    hinhAnh: require('../assets/canon-rf-50mm-f18.webp'),
+    danhMuc: 'Ống kính',
+    noiBat: true,
+  },
+  {
+    id: 'SP03',
+    ten: 'Canon EF 85mm F1.8 USM',
+    moTa: 'Ống kính tiêu cự chân dung, lấy nét nhanh và chính xác.',
+    gia: 6200000,
+    hinhAnh: require('../assets/canon-ef-85mm-f18.webp'),
+    danhMuc: 'Ống kính',
+    noiBat: false,
+  },
+  {
+    id: 'SP04',
+    ten: 'Godox TT685 II',
+    moTa: 'Đèn flash rời hỗ trợ chụp chân dung và chụp sự kiện.',
+    gia: 2800000,
+    hinhAnh: require('../assets/godox-flash-reference.webp'),
+    danhMuc: 'Ánh sáng',
+    noiBat: true,
+  },
+  {
+    id: 'SP05',
+    ten: 'SanDisk Extreme PRO 128GB',
+    moTa: 'Thẻ nhớ tốc độ cao, phù hợp chụp ảnh và quay video.',
+    gia: 650000,
+    hinhAnh: require('../assets/sandisk-extreme-pro-128gb.webp'),
+    danhMuc: 'Phụ kiện',
+    noiBat: false,
+  },
+  {
+    id: 'SP06',
+    ten: 'Benro T600',
+    moTa: 'Chân máy ảnh chắc chắn, hỗ trợ chụp ảnh ổn định.',
+    gia: 850000,
+    hinhAnh: require('../assets/benro-t600.webp'),
+    danhMuc: 'Phụ kiện',
+    noiBat: false,
+  },
+];
+
+export default sanPham;
