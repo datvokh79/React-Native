@@ -6,13 +6,14 @@ CAMPUS 24 là ứng dụng quản lý thời khóa biểu cá nhân được xâ
 
 Trong quá trình thực hiện, em lựa chọn phong cách giao diện hiện đại, đơn giản, phù hợp với ứng dụng dành cho sinh viên. Giao diện sử dụng tông màu xanh đậm kết hợp với nền sáng, các thẻ lịch học được thiết kế riêng để thông tin dễ nhìn và không bị rối.
 
-**Thông tin sinh viên**
+**Thông tin**
 
 - Họ và tên: Võ Tiến Đạt
 - Lớp: CĐ-CNTT18B
 - Mã sinh viên: CDCNTT18B09
 - Tên ứng dụng: ScheduleApp
 - Tên giao diện: CAMPUS 24
+- Link chạy thử: https://snack.expo.dev/@tiendatkh79/scheduleapp
 
 ## 2. Công nghệ sử dụng
 
@@ -304,8 +305,8 @@ Sau khi hoàn thành, ứng dụng có các chức năng chính:
 
 - Nền tảng thực hiện: Expo Snack
 - Tên ứng dụng khi nộp: ScheduleApp
-- Link chạy thử: DÁN LINK EXPO SNACK CỦA BẠN TẠI ĐÂY
-- Link mã nguồn GitHub: DÁN LINK REPOSITORY CỦA BẠN TẠI ĐÂY
+- Link chạy thử: https://snack.expo.dev/@tiendatkh79/scheduleapp
+- Link mã nguồn GitHub: https://github.com/datvokh79/React-Native
 
 ## 11. Kết luận
 
