@@ -1,0 +1,58 @@
+const dichVu = [
+  {
+    id: 'DV01',
+    ten: 'Chân dung nàng thơ',
+    nhom: 'STUDIO',
+    thoiLuong: '45 phút',
+    gia: 350000,
+    anh: require('../assets/chan_dung.jpg'),
+    moTa: 'Bộ ảnh chân dung nhẹ nhàng, tập trung vào thần thái và vẻ đẹp tự nhiên. Phù hợp với những ai yêu thích phong cách nàng thơ.',
+  },
+  {
+    id: 'DV02',
+    ten: 'Áo dài bên biển',
+    nhom: 'BEACH',
+    thoiLuong: '60 phút',
+    gia: 500000,
+    anh: require('../assets/ao_dai.jpg'),
+    moTa: 'Lưu giữ nét đẹp truyền thống trong khung cảnh biển Nha Trang. Phù hợp với những bộ ảnh áo dài dịu dàng.',
+  },
+  {
+    id: 'DV03',
+    ten: 'Couple - Khoảnh khắc đôi',
+    nhom: 'BEACH',
+    thoiLuong: '90 phút',
+    gia: 750000,
+    anh: require('../assets/couple.jpg'),
+    moTa: 'Ghi lại những khoảnh khắc tự nhiên và đáng nhớ của hai bạn trong không gian biển đầy nắng.',
+  },
+  {
+    id: 'DV04',
+    ten: 'Sunset Portrait',
+    nhom: 'BEACH',
+    thoiLuong: '60 phút',
+    gia: 600000,
+    anh: require('../assets/sunset.jpg'),
+    moTa: 'Bộ ảnh chân dung ngoài trời trong ánh nắng cuối ngày, mang phong cách ấm áp và giàu cảm xúc.',
+  },
+  {
+    id: 'DV05',
+    ten: 'Chân dung nghệ thuật',
+    nhom: 'STUDIO',
+    thoiLuong: '60 phút',
+    gia: 550000,
+    anh: require('../assets/nghe_thuat.jpg'),
+    moTa: 'Chụp chân dung trong studio với ánh sáng được sắp đặt, tạo nên những bức ảnh cá tính và chuyên nghiệp.',
+  },
+  {
+    id: 'DV06',
+    ten: 'Family - Gia đình',
+    nhom: 'BEACH',
+    thoiLuong: '90 phút',
+    gia: 850000,
+    anh: require('../assets/gia_dinh.jpg'),
+    moTa: 'Lưu giữ những khoảnh khắc gắn kết của gia đình qua bộ ảnh ngoài trời tự nhiên và ấm áp.',
+  },
+];
+
+export default dichVu;
