@@ -598,7 +598,7 @@ Sau khi người dùng nhấn Tạo hồ sơ, giao diện chuyển sang biểu m
 
 | Chưa có hồ sơ | Tạo hồ sơ |
 |---|---|
-| ![Hồ sơ trống](./HinhAnh/08_ho_so_trong.webp) | ![Biểu mẫu](./HinhAnh/02_them_ho_so.png) |
+| ![Hồ sơ trống](./HinhAnh/08_ho_so_trong.png) | ![Biểu mẫu](./HinhAnh/02_them_ho_so.png) |
 
 ### 8.2. Từ biểu mẫu sang trang hồ sơ
 
@@ -608,7 +608,7 @@ Thông tin văn bản và ảnh đại diện được trình bày theo bố c�
 
 | Nhập thông tin | Hiển thị hồ sơ |
 |---|---|
-| ![Nhập hồ sơ](./HinhAnh/03_chon_anh.png) | ![Hồ sơ đã lưu](./HinhAnh/01_trang_ho_so.png) |
+| ![Nhập hồ sơ](./HinhAnh/03_chon_anh.png) | ![Hồ sơ đã lưu](./HinhAnh/09_trang_ho_so.png) |
 
 ### 8.3. Từ trang hồ sơ sang chỉnh sửa
 
@@ -618,7 +618,7 @@ Người dùng có thể thay đổi thông tin hoặc ảnh đại diện và l
 
 | Hồ sơ hiện tại | Chỉnh sửa hồ sơ |
 |---|---|
-| ![Hồ sơ](./HinhAnh/01_trang_ho_so.png) | ![Chỉnh sửa](./HinhAnh/04_sua_ho_so.png) |
+| ![Hồ sơ](./HinhAnh/09_trang_ho_so.png) | ![Chỉnh sửa](./HinhAnh/10_sua_ho_so.png) |
 
 ### 8.4. Từ trang hồ sơ sang xác nhận xóa
 
@@ -628,7 +628,7 @@ Sau khi xác nhận, hồ sơ được xóa và ứng dụng quay về trạng t
 
 | Trang hồ sơ | Xác nhận xóa | Sau khi xóa |
 |---|---|---|
-| ![Hồ sơ](./HinhAnh/01_trang_ho_so.png) | ![Xác nhận](./HinhAnh/05_xoa_ho_so.png) | ![Hồ sơ trống](./HinhAnh/08_ho_so_trong.webp) |
+| ![Hồ sơ](./HinhAnh/10_sua_ho_so.png) | ![Xác nhận](./HinhAnh/05_xoa_ho_so.png) | ![Hồ sơ trống](./HinhAnh/08_ho_so_trong.png) |
 
 ## 9. Luồng hoạt động của ứng dụng
 
