@@ -152,7 +152,7 @@ Việc tách hoa văn thành component riêng giúp em có thể sử dụng l�
 
 **Hình ảnh kết quả hoa văn:**
 
-![Hoa văn](./HinhAnh/06_hoa_van.webp)
+![Hoa văn](./HinhAnh/06_hoa_van.png)
 
 Hình ảnh trên thể hiện các đường nét hình học được bố trí theo dạng vòng tròn trên nền xanh navy.
 
@@ -175,7 +175,7 @@ Các thành phần chính gồm:
 
 **Hình ảnh giao diện bìa:**
 
-![Bìa hộ chiếu](./HinhAnh/07_bia_ho_chieu.webp)
+![Bìa hộ chiếu](./HinhAnh/07_bia_ho_chieu.png)
 
 Phần tiêu đề được đặt ở vị trí trung tâm để tạo điểm nhấn. Các chi tiết hoa văn được bố trí ở góc nhằm giữ cho nội dung chính dễ đọc.
 
@@ -189,7 +189,7 @@ Thay vì để màn hình trống, ứng dụng hiển thị biểu tượng, th
 
 **Hình ảnh giao diện khi chưa có hồ sơ:**
 
-![Hồ sơ trống](./HinhAnh/08_ho_so_trong.webp)
+![Hồ sơ trống](./HinhAnh/08_ho_so_trong.png)
 
 Giao diện gồm:
 
