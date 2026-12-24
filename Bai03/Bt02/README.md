@@ -153,7 +153,7 @@ Khi một trạng thái thay đổi, React Native sẽ cập nhật lại giao d
 
 Ví dụ khi sao chép thành công, `daSaoChep` chuyển thành `true` và dòng thông báo đã sao chép được hiển thị.
 
-## 6. Component nhập văn bản
+## 6. Nhập văn bản
 
 ### 6.1. TextInput
 
