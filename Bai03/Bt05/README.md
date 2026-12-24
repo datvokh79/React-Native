@@ -9,10 +9,10 @@
 - **MSSV:** CDCNTT18B09
 - **Lớp:** CĐ-CNTT18B
 
-**Link ứng dụng Expo:** [Mở DeviceStateApp trên Expo Snack](https://snack.expo.dev/@tiendatkh79/devicestateapp)
+**Link ứng dụng Expo:**
 
+- [Mở DeviceStateApp trên Expo Snack](https://snack.expo.dev/@tiendatkh79/devicestateapp)
 - [Xem mã nguồn Bt05 trên GitHub](https://github.com/datvokh79/React-Native/tree/main/Bai03/Bt05)
-
 
 Trong bài tập này, em xây dựng ứng dụng giám sát trạng thái thiết bị bằng React Native trên Expo Snack.
 
@@ -21,6 +21,12 @@ Trong bài tập này, em xây dựng ứng dụng giám sát trạng thái thi�
 Về giao diện, em lấy cảm hứng từ hệ thống JARVIS trong Iron Man, sử dụng nền tối, các vòng HUD chuyển động và lò phản ứng năng lượng ở trung tâm. Em đặt tên giao diện là ARC CORE.
 
 Ngoài chức năng giám sát mạng thật, em bổ sung chế độ mô phỏng để có thể kiểm tra sự thay đổi giao diện và nhật ký ngay khi chạm vào lò phản ứng.
+
+### Giao diện chính của ứng dụng
+
+![Giao diện chính ARC CORE](HinhAnh/01_GiamSatMangThat.png)
+
+---
 
 ## 2. Các chức năng của ứng dụng
 
@@ -48,6 +54,8 @@ Ngoài chức năng giám sát mạng thật, em bổ sung chế độ mô phỏ
 
 **Lưu ý:** Chức năng chạm vào lò phản ứng chỉ mô phỏng trạng thái kết nối trong ứng dụng. Chức năng này không bật hoặc tắt Wi-Fi, dữ liệu di động hay thay đổi cài đặt mạng của thiết bị.
 
+---
+
 ## 3. Công nghệ sử dụng
 
 | Công nghệ | Mục đích |
@@ -62,15 +70,24 @@ Ngoài chức năng giám sát mạng thật, em bổ sung chế độ mô phỏ
 | Pressable | Xử lý thao tác chạm vào lò phản ứng |
 | StyleSheet | Định dạng giao diện |
 
-## 4. Cấu trúc các component
+---
+
+## 4. Cấu trúc thư mục và component
 
 ```text
-DeviceStateApp
+Bt05/
 ├── App.js
 ├── GiaoDien.js
 ├── LoPhanUng.js
 ├── BangTrangThai.js
-└── NhatKy.js
+├── NhatKy.js
+├── Readme.md
+└── HinhAnh/
+    ├── 01_GiamSatMangThat.png
+    ├── 02_MatKetNoiMang.png
+    ├── 03_CheDoGiaLap.png
+    ├── 04_BangTrangThai.png
+    └── 05_NhatKyHeThong.png
 ```
 
 ### App.js
@@ -86,7 +103,7 @@ Component chính của ứng dụng, có nhiệm vụ:
 
 ### GiaoDien.js
 
-Chứa bảng màu dùng chung cho ứng dụng.
+Chứa bảng màu dùng chung cho ứng dụng, giúp các component sử dụng màu sắc thống nhất.
 
 ### LoPhanUng.js
 
@@ -99,6 +116,8 @@ Component hiển thị trạng thái kết nối mạng, loại mạng và trạ
 ### NhatKy.js
 
 Component hiển thị các sự kiện gần nhất cùng thời gian và màu sắc tương ứng.
+
+---
 
 ## 5. Giải thích code và sự thay đổi giao diện
 
@@ -201,9 +220,17 @@ Em sử dụng `mangTruoc` để so sánh với trạng thái trước đó, tr�
 
 Khi kết nối thay đổi, bảng trạng thái và màu sắc lò phản ứng cũng được cập nhật theo nếu đang ở chế độ giám sát mạng thật.
 
-**Hình minh chứng:**
+#### Khi có kết nối mạng
+
+Ứng dụng hiển thị trạng thái trực tuyến, lò phản ứng phát sáng màu cyan và bảng kết nối hiển thị thông tin mạng hiện tại.
 
 ![Giao diện khi có kết nối mạng](HinhAnh/01_GiamSatMangThat.png)
+
+#### Khi mất kết nối mạng
+
+Khi thiết bị mất kết nối, ứng dụng cập nhật trạng thái ngoại tuyến và chuyển màu lò phản ứng sang đỏ.
+
+![Giao diện khi mất kết nối mạng](HinhAnh/02_MatKetNoiMang.png)
 
 ### 5.4. Theo dõi trạng thái hoạt động của ứng dụng
 
@@ -239,19 +266,17 @@ const theoDoiApp = AppState.addEventListener(
 
 Em sử dụng `AppState` để theo dõi trạng thái của ứng dụng.
 
-Các trạng thái được hiển thị gồm:
+Các trạng thái được xử lý gồm:
 
 - `active`: Ứng dụng đang hoạt động.
 - `background`: Ứng dụng chuyển vào nền.
-- `inactive`: Ứng dụng tạm ngưng hoạt động.
+- `inactive`: Ứng dụng tạm ngưng hoạt động trên các nền tảng có hỗ trợ trạng thái này.
 
 Khi trạng thái thay đổi, ứng dụng cập nhật bảng thông tin và thêm sự kiện vào nhật ký cùng thời gian ghi nhận.
 
 Việc nhận sự kiện khi chạy nền phụ thuộc vào hệ điều hành và môi trường chạy ứng dụng.
 
-**Hình minh chứng:**
-
-![Nhật ký thay đổi trạng thái ứng dụng](HinhAnh/04_TrangThaiUngDung.png)
+Những sự kiện thay đổi trạng thái ứng dụng có thể được xem trong phần nhật ký hệ thống ở mục 5.12.
 
 ### 5.5. Tạo lò phản ứng – LoPhanUng.js
 
@@ -410,6 +435,8 @@ Giá trị `online` được truyền từ component `App` xuống:
 
 Nhờ đó, lò phản ứng không cần tự theo dõi mạng mà chỉ hiển thị theo trạng thái được component cha truyền vào.
 
+Sự thay đổi màu sắc giúp người dùng nhận biết trạng thái kết nối ngay cả khi chưa đọc thông tin trong bảng trạng thái.
+
 ### 5.8. Chạm vào lò phản ứng để mô phỏng
 
 Đây là tính năng mở rộng do em bổ sung để tăng khả năng tương tác và minh họa sự thay đổi trạng thái giao diện.
@@ -455,13 +482,11 @@ Kết quả:
 - Bảng trạng thái và nhật ký cập nhật theo.
 - Chế độ mô phỏng được ghi rõ trên giao diện.
 
-**Chức năng này không ngắt kết nối mạng thật của thiết bị.** NetInfo vẫn tiếp tục theo dõi kết nối thực tế.
+**Hình minh chứng chế độ mô phỏng:**
 
-**Hình minh chứng:**
+![Chế độ giả lập ARC CORE](HinhAnh/03_CheDoGiaLap.png)
 
-![Mô phỏng ngắt kết nối](HinhAnh/02_MoPhongNgatKetNoi.png)
-
-![Mô phỏng khôi phục kết nối](HinhAnh/03_MoPhongKhoiPhuc.png)
+Chức năng này không ngắt kết nối mạng thật của thiết bị. NetInfo vẫn tiếp tục theo dõi kết nối thực tế.
 
 ### 5.9. Trở về chế độ giám sát mạng thật
 
@@ -512,6 +537,10 @@ Màu xanh lá biểu thị trạng thái trực tuyến, màu đỏ biểu thị
 Trong chế độ mô phỏng, loại mạng vẫn là loại kết nối thực tế do NetInfo cung cấp.
 
 Em tách bảng thông tin thành component riêng để có thể tái sử dụng cùng một kiểu hiển thị cho kết nối mạng và trạng thái ứng dụng.
+
+**Hình minh chứng bảng trạng thái thiết bị:**
+
+![Bảng trạng thái thiết bị](HinhAnh/04_BangTrangThai.png)
 
 ### 5.11. Ghi nhật ký sự kiện
 
@@ -588,9 +617,9 @@ Màu của điểm đánh dấu được lấy từ dữ liệu sự kiện, gi�
 
 Nhật ký được lưu trong state khi ứng dụng đang chạy, không lưu vào cơ sở dữ liệu.
 
-**Hình minh chứng:**
+**Hình minh chứng nhật ký hệ thống:**
 
-![Nhật ký hệ thống](HinhAnh/05_NhatKyHeThong.png)
+![Nhật ký hệ thống ARC CORE](HinhAnh/05_NhatKyHeThong.png)
 
 ### 5.13. Hủy listener khi component bị tháo
 
@@ -608,6 +637,8 @@ Em sử dụng hàm cleanup trong `useEffect` để hủy các listener đã đ�
 
 Việc dọn dẹp giúp tránh listener tiếp tục hoạt động khi component không còn được sử dụng.
 
+---
+
 ## 6. Kiểm thử ứng dụng
 
 | Thao tác kiểm thử | Kết quả mong đợi |
@@ -622,6 +653,8 @@ Việc dọn dẹp giúp tránh listener tiếp tục hoạt động khi compone
 | Chọn trở về giám sát mạng thật | Hiển thị trạng thái mạng thực tế |
 | Phát sinh hơn 5 sự kiện | Chỉ hiển thị 5 sự kiện mới nhất |
 
+---
+
 ## 7. Kết luận
 
 Qua bài tập này, em đã sử dụng React Native để xây dựng ứng dụng theo dõi trạng thái thiết bị, kết hợp quản lý state, theo dõi sự kiện và cập nhật giao diện tự động.
@@ -630,6 +663,9 @@ Em cũng thực hành chia ứng dụng thành các component riêng, truyền d
 
 Phần mô phỏng lò phản ứng là chức năng mở rộng nhằm minh họa sự thay đổi trạng thái và nhật ký sự kiện. Chức năng giám sát kết nối mạng thật vẫn được giữ làm chức năng chính của bài tập.
 
+---
+
 ## 8. Link ứng dụng
 
-- Expo Snack: [DeviceStateApp](https://snack.expo.dev/@tiendatkh79/devicestateapp)
+- **Expo Snack:** [DeviceStateApp – ARC CORE](https://snack.expo.dev/@tiendatkh79/devicestateapp)
+- **GitHub:** [Mã nguồn bài tập Bt05](https://github.com/datvokh79/React-Native/tree/main/Bai03/Bt05)
