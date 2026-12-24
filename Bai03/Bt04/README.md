@@ -608,7 +608,7 @@ Thông tin văn bản và ảnh đại diện được trình bày theo bố c�
 
 | Nhập thông tin | Hiển thị hồ sơ |
 |---|---|
-| ![Nhập hồ sơ](./HinhAnh/03_chon_anh.png) | ![Hồ sơ đã lưu](./HinhAnh/09_trang_ho_so.png) |
+| ![Nhập hồ sơ](./HinhAnh/11_them_ho_so.png) | ![Hồ sơ đã lưu](./HinhAnh/09_trang_ho_so.png) |
 
 ### 8.3. Từ trang hồ sơ sang chỉnh sửa
 
