@@ -11,6 +11,7 @@
 - Thư viện sử dụng: expo-clipboard
 
 **Link ứng dụng Expo:** [ClipboardApp](https://snack.expo.dev/@tiendatkh79/clipboardapp)
+
 **GitHub:** https://github.com/datvokh79/React-Native
 
 ## 1. Giới thiệu ứng dụng
