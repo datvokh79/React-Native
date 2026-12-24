@@ -10,6 +10,8 @@ Mục đích chính của bài tập là tìm hiểu cách sử dụng Redux đ�
 
 Ứng dụng được xây dựng trên Expo Snack, sử dụng JavaScript và React Native.
 
+**Expo Snack:** https://snack.expo.dev/@tiendatkh79/shoppingapp
+
 ## 2. Công nghệ sử dụng
 
 | Công nghệ | Công dụng |
