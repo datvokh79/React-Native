@@ -140,7 +140,7 @@ Việc tách style giúp em dễ thay đổi giao diện mà không phải chỉ
 
 **Hình ảnh trước và sau khi thay đổi style:**
 
-![Thay đổi giao diện thẻ ghi chú](images/02-thay-doi-style.png)
+![Thay đổi giao diện thẻ ghi chú](images/02-thay-doi-style.png)  ![Thay đổi giao diện thẻ ghi chú](images/02.1-thay-doi-style.png)
 
 ### 6.3. Nền chuyển màu
 
@@ -440,19 +440,7 @@ Ví dụ khi người dùng đánh dấu một ghi chú quan trọng:
 
 Cách chia component giúp từng file có nhiệm vụ rõ ràng và thuận tiện khi sửa lỗi hoặc thay đổi giao diện.
 
-## 8. Hướng dẫn chạy ứng dụng
-
-### Chạy trên Expo Snack
-
-1. Truy cập https://snack.expo.dev/
-2. Mở đường dẫn ứng dụng đã nộp.
-3. Kiểm tra các dependencies.
-4. Chọn chế độ xem trước Android hoặc Web.
-5. Thực hiện thêm ghi chú và kiểm tra các chức năng.
-
-Có thể sử dụng Expo Go trên điện thoại để mở ứng dụng bằng mã QR nếu phiên bản và thư viện tương thích.
-
-## 9. Kiểm tra chức năng
+## 8. Kiểm tra chức năng
 
 | Chức năng | Cách kiểm tra |
 |---|---|
@@ -478,4 +466,4 @@ Trong quá trình xây dựng giao diện, em tập trung điều chỉnh màu s
 ## 11. Link nộp bài
 
 - Expo Snack: [OfflineNoteApp](https://snack.expo.dev/@tiendatkh79/offlinenoteapp)
-- GitHub: [Bt06]((https://github.com/datvokh79/React-Native/tree/main/Bai03/Bt06))
+- GitHub: [Bt06](https://github.com/datvokh79/React-Native/tree/main/Bai03/Bt06)
