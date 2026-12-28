@@ -592,7 +592,7 @@ Các hình ảnh dưới đây minh họa giao diện và các thành phần c�
 
 **Hình ảnh minh chứng:**
 
-![Màn hình chào mừng](./images/01 – Màn hình chào mừng.png)
+![Màn hình chào mừng](./images/01-chao-mung.png)
 
 ### 6.2. Màn hình bản đồ và GPS
 
@@ -605,9 +605,9 @@ Các hình ảnh dưới đây minh họa giao diện và các thành phần c�
 
 **Hình ảnh minh chứng:**
 
-![Màn hình bản đồ](./images/02 – Màn hình bản đồ.png)
+![Màn hình bản đồ](./images/02-ban-do.png)
 
-![Thông tin GPS](./images/03 – Thông tin GPS.png)
+![Thông tin GPS](./images/03-thong-tin-gps.png)
 
 ### 6.3. Màn hình đang ghi hành trình
 
@@ -620,9 +620,9 @@ Các hình ảnh dưới đây minh họa giao diện và các thành phần c�
 
 **Hình ảnh minh chứng:**
 
-![Đang ghi hành trình](./images/04 – Đang ghi hành trình.png)
+![Đang ghi hành trình](./images/04-dang-ghi-hanh-trinh.png)
 
-![Xác nhận kết thúc](./images/05 – Xác nhận kết thúc.png)
+![Xác nhận kết thúc](./images/05-xac-nhan-ket-thuc.png)
 
 
 ### 6.4. Màn hình lịch sử
@@ -635,7 +635,7 @@ Các hình ảnh dưới đây minh họa giao diện và các thành phần c�
 
 **Hình ảnh minh chứng:**
 
-![Lịch sử hành trình](./images/06 – Lịch sử hành trình.png)
+![Lịch sử hành trình](./images/06-lich-su.png)
 
 ### 6.5. Màn hình chi tiết hành trình
 
@@ -648,7 +648,7 @@ Các hình ảnh dưới đây minh họa giao diện và các thành phần c�
 
 **Hình ảnh minh chứng:**
 
-![Chi tiết hành trình](./images/07 – Chi tiết hành trình.png)
+![Chi tiết hành trình](./images/07-chi-tiet-hanh-trinh.png)
 
 ### 6.6. Màn hình cá nhân
 
@@ -660,7 +660,7 @@ Các hình ảnh dưới đây minh họa giao diện và các thành phần c�
 
 **Hình ảnh minh chứng:**
 
-![Màn hình cá nhân](./images/08 – Màn hình cá nhân.png)
+![Màn hình cá nhân](./images/08-ca-nhan.png)
 
 ---
 
