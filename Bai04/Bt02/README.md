@@ -11,7 +11,7 @@
 
 MARGIN là ứng dụng sổ tay cá nhân được xây dựng nhằm hỗ trợ người dùng ghi chép, quản lý và lưu trữ những nội dung hằng ngày như công việc, học tập, ý tưởng và thông tin cá nhân.
 
-Khi thực hiện bài tập, mình chọn thiết kế ứng dụng theo phong cách sổ tay kết hợp với bố cục tạp chí hiện đại. Giao diện sử dụng màu kem làm nền, màu nâu đỏ làm điểm nhấn và các thẻ nội dung được bo góc nhẹ. Mục đích là tạo cảm giác giống một cuốn sổ ghi chép cá nhân thay vì một ứng dụng quản lý dữ liệu thông thường.
+Khi thực hiện bài tập, em chọn thiết kế ứng dụng theo phong cách sổ tay kết hợp với bố cục tạp chí hiện đại. Giao diện sử dụng màu kem làm nền, màu nâu đỏ làm điểm nhấn và các thẻ nội dung được bo góc nhẹ. Mục đích là tạo cảm giác giống một cuốn sổ ghi chép cá nhân thay vì một ứng dụng quản lý dữ liệu thông thường.
 
 Ứng dụng được chia thành nhiều component và màn hình riêng biệt. Phần xử lý dữ liệu được tách khỏi giao diện để code dễ theo dõi, chỉnh sửa và phát triển thêm.
 
@@ -447,33 +447,12 @@ Màn hình cung cấp các thao tác sao lưu, khôi phục và xóa dữ liệu
 
 Trong quá trình chạy thử, một số nội dung bị thanh trạng thái phía trên và thanh điều hướng phía dưới che khuất.
 
-Mình đã bổ sung `SafeAreaProvider` và `SafeAreaView` từ `react-native-safe-area-context` để xử lý vùng an toàn, giúp nội dung hiển thị đúng vị trí hơn trên điện thoại.
-
-## 9. Kiểm tra ứng dụng
-
-Các nội dung cần kiểm tra sau khi hoàn thiện:
-
-| STT | Nội dung kiểm tra | Kết quả |
-|---|---|---|
-| 1 | Mở ứng dụng và tải dữ liệu | Chưa cập nhật |
-| 2 | Tạo ghi chú mới | Chưa cập nhật |
-| 3 | Xem chi tiết ghi chú | Chưa cập nhật |
-| 4 | Chỉnh sửa ghi chú | Chưa cập nhật |
-| 5 | Xóa một ghi chú | Chưa cập nhật |
-| 6 | Tìm kiếm ghi chú | Chưa cập nhật |
-| 7 | Lọc theo danh mục | Chưa cập nhật |
-| 8 | Thống kê số lượng ghi chú | Chưa cập nhật |
-| 9 | Sao lưu dữ liệu | Chưa cập nhật |
-| 10 | Xóa dữ liệu chính | Chưa cập nhật |
-| 11 | Khôi phục dữ liệu từ bản sao lưu | Chưa cập nhật |
-| 12 | Kiểm tra hiển thị trên điện thoại | Đã điều chỉnh Safe Area |
-
-Sau khi kiểm tra trực tiếp, kết quả sẽ được cập nhật tương ứng trong bảng.
+Em đã bổ sung `SafeAreaProvider` và `SafeAreaView` từ `react-native-safe-area-context` để xử lý vùng an toàn, giúp nội dung hiển thị đúng vị trí hơn trên điện thoại.
 
 ## 10. Tổng kết
 
-Qua bài tập My Notebook, mình đã thực hành xây dựng một ứng dụng ghi chú bằng React Native và Expo Snack.
+Qua bài tập My Notebook, em đã thực hành xây dựng một ứng dụng ghi chú bằng React Native và Expo Snack.
 
-Trong quá trình thực hiện, mình đã sử dụng component, props, state, React Hooks, FlatList, xử lý sự kiện và lưu trữ dữ liệu JSON bằng Expo FileSystem.
+Trong quá trình thực hiện, em đã sử dụng component, props, state, React Hooks, FlatList, xử lý sự kiện và lưu trữ dữ liệu JSON bằng Expo FileSystem.
 
-Điểm mình chú trọng là chia ứng dụng thành nhiều phần riêng biệt thay vì viết toàn bộ code trong một file. Các component phụ trách giao diện, screens phụ trách từng màn hình, hooks quản lý trạng thái và services xử lý lưu trữ dữ liệu.
+Điểm em chú trọng là chia ứng dụng thành nhiều phần riêng biệt thay vì viết toàn bộ code trong một file. Các component phụ trách giao diện, screens phụ trách từng màn hình, hooks quản lý trạng thái và services xử lý lưu trữ dữ liệu.
