@@ -1,0 +1,14 @@
+
+{
+  "expo": {
+    "name": "SettingsApp",
+    "slug": "settings-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.tiendat.nexora",
+      "softwareKeyboardLayoutMode": "resize"
+    }
+  }
+}
