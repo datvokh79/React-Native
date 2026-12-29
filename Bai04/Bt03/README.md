@@ -36,7 +36,7 @@ Trong quá trình thực hiện, em chia mã nguồn thành nhiều thư mục n
 - **Tên bài nộp:** StudentApp
 - **Tên ứng dụng:** CLASSROOM DESK – Student Manager
 - **Nền tảng:** Expo Snack
-- **Link ứng dụng:** [CLASSROOM DESK – StudentApp](https://snack.expo.dev/@tiendatkh79/notebookapp)
+- **Link ứng dụng:** [CLASSROOM DESK – StudentApp](https://snack.expo.dev/@tiendatkh79/studentapp)
 
 Ứng dụng được xây dựng và chạy thử trên Expo Snack. Người dùng có thể mở đường dẫn để xem mã nguồn và chạy thử ứng dụng trên môi trường được hỗ trợ.
 
