@@ -437,6 +437,8 @@ Hiển thị đầy đủ nội dung của ghi chú đang chọn, kèm theo các
 
 ![Sao lưu dữ liệu](images/sao-luu-du-lieu.png)
 
+![Khôi phục dữ liệu](images/khoi-phuc-du-lieu.png)
+
 Màn hình cung cấp các thao tác sao lưu, khôi phục và xóa dữ liệu chính.
 
 ### 8.7. Giao diện sau khi điều chỉnh Safe Area
