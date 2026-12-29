@@ -451,7 +451,7 @@ Trong quá trình chạy thử, một số nội dung bị thanh trạng thái p
 
 Em đã bổ sung `SafeAreaProvider` và `SafeAreaView` từ `react-native-safe-area-context` để xử lý vùng an toàn, giúp nội dung hiển thị đúng vị trí hơn trên điện thoại.
 
-## 10. Tổng kết
+## 9. Tổng kết
 
 Qua bài tập My Notebook, em đã thực hành xây dựng một ứng dụng ghi chú bằng React Native và Expo Snack.
 
