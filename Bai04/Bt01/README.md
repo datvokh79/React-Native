@@ -13,8 +13,8 @@
 
 ### Liên kết bài nộp
 
-- **Expo Snack:** [Dán link ứng dụng Expo tại đây]
-- **GitHub Bt01:** [Dán link thư mục hoặc repository GitHub tại đây]
+- **Expo Snack:** [SettingsApp](https://snack.expo.dev/@tiendatkh79/settingsapp)
+- **GitHub:** [Bt01](https://github.com/datvokh79/React-Native/tree/main/Bai04/Bt01)
 
 ---
 
