@@ -517,19 +517,19 @@ images/
 ```
 
 ### Danh sách ghi chú
-![Danh sách ghi chú](images/danh-sach.png)
+<img src="images/danh-sach.png" alt="Danh sách ghi chú" width="300" />
 
 ### Chi tiết ghi chú
-![Chi tiết ghi chú](images/chi-tiet.png)
+<img src="images/chi-tiet.png" alt="Chi tiết ghi chú" width="300" />
 
 ### Thêm ghi chú
-![Biểu mẫu thêm ghi chú](images/them-ghi-chu.png)
+<img src="images/them-ghi-chu.png" alt="Biểu mẫu thêm ghi chú" width="300" />
 
 ### Sửa ghi chú
-![Biểu mẫu sửa ghi chú](images/sua-ghi-chu.png)
+<img src="images/sua-ghi-chu.png" alt="Biểu mẫu sửa ghi chú" width="300" />
 
 ### Kiểm tra nhập trống
-![Thông báo nhập trống](images/thong-bao-nhap-trong.png)
+<img src="images/thong-bao-nhap-trong" alt="Thông báo nhập trống" width="300" />
 
 ## 10. Ghi chú sau bài thực hành
 
