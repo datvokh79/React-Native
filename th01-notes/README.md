@@ -516,9 +516,6 @@ images/
 └── thong-bao-nhap-trong.png
 ```
 
-Thêm các dòng Markdown bên dưới sau khi đã chụp và lưu đúng tên ảnh.
-
-<!--
 ### Danh sách ghi chú
 ![Danh sách ghi chú](images/danh-sach.png)
 
@@ -533,7 +530,6 @@ Thêm các dòng Markdown bên dưới sau khi đã chụp và lưu đúng tên 
 
 ### Kiểm tra nhập trống
 ![Thông báo nhập trống](images/thong-bao-nhap-trong.png)
--->
 
 ## 10. Ghi chú sau bài thực hành
 
