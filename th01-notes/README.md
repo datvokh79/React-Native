@@ -529,7 +529,7 @@ images/
 <img src="images/sua-ghi-chu.png" alt="Biểu mẫu sửa ghi chú" width="300" />
 
 ### Kiểm tra nhập trống
-<img src="images/thong-bao-nhap-trong" alt="Thông báo nhập trống" width="300" />
+<img src="images/thong-bao-nhap-trong.png" alt="Thông báo nhập trống" width="300" />
 
 ## 10. Ghi chú sau bài thực hành
 
